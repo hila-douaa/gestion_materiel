@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Action pour ouvrir la fenêtre -->
+    <record id="action_gestion_materiel" model="ir.actions.act_window">
+        <field name="name">Inventaire Matériel</field>
+        <field name="res_model">gestion.materiel</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <!-- Menu Principal en haut -->
+    <menuitem id="menu_materiel_root" name="Matériel" sequence="10"/>
+    
+    <!-- Sous-menu à gauche -->
+    <menuitem id="menu_materiel_liste" name="Mon Matériel" 
+              parent="menu_materiel_root" 
+              action="action_gestion_materiel"/>
+</odoo>
